@@ -1,16 +1,18 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# ── Dependencies ──────────────────────────────────────────────
 node_modules/
 
-# Expo
+# ── Expo ──────────────────────────────────────────────────────
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# ── Native builds ─────────────────────────────────────────────
 .kotlin/
+/ios/
+/android/
 *.orig.*
 *.jks
 *.p8
@@ -18,24 +20,32 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
-# Metro
+# ── Metro bundler ─────────────────────────────────────────────
 .metro-health-check*
 
-# debug
+# ── Env files ─────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# ── Debug logs ────────────────────────────────────────────────
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
+# ── TypeScript ────────────────────────────────────────────────
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+*.pem
+.AppleDouble
+.LSOverride
+
+# ── Editor ────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
